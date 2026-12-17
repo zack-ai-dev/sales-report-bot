@@ -1,0 +1,8 @@
+order_id,date,product_name,quantity,unit_price,customer_email,status
+1001,2026-12-10,Laptop,2,500,user1@gmail.com,completed
+1002,2026-12-10,Mouse,5,20,user2@gmail.com,completed
+1003,2026-12-11,Keyboard,3,50,user3@gmail.com,completed
+1004,2026-12-11,Monitor,1,200,user4@gmail.com,completed
+1005,2026-12-11,Mouse,4,20,user5@gmail.com,completed
+1006,2026-12-11,Laptop,1,500,user6@gmail.com,cancelled
+1007,2026-12-11,Headphones,2,80,user7@gmail.com,completed

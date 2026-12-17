@@ -1,0 +1,10 @@
+sender_email: "your_email@gmail.com"
+recipient_email: "manager@gmail.com"
+shop_name: "My Online Store"
+smtp_server: "smtp.gmail.com"
+smtp_port: 465
+password_env_var: "GMAIL_APP_PASSWORD"
+excluded_statuses:
+  - cancelled
+  - canceled
+  - refunded
